@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="preferences_category_general">General</string>
+    <string name="preferences_category_overlay">Overlay</string>
+
+    <string name="pref_min_per_km_key">min_per_km</string>
+    <string name="pref_min_per_km_title">Precio mínimo por km</string>
+    <string name="pref_min_per_km_summary">Rechaza viajes que paguen menos (RD$/km)</string>
+    <string name="pref_min_per_km_default">35</string>
+
+    <string name="pref_cost_per_km_key">cost_per_km</string>
+    <string name="pref_cost_per_km_title">Tu costo por km</string>
+    <string name="pref_cost_per_km_summary">Gasolina + desgaste (RD$/km)</string>
+    <string name="pref_cost_per_km_default">12</string>
+
+    <string name="pref_cost_per_min_key">cost_per_min</string>
+    <string name="pref_cost_per_min_title">Tu costo por minuto</string>
+    <string name="pref_cost_per_min_summary">Tiempo = dinero (RD$/min)</string>
+    <string name="pref_cost_per_min_default">2.5</string>
+
+    <string name="pref_fixed_cost_key">fixed_cost</string>
+    <string name="pref_fixed_cost_title">Costo fijo por viaje</string>
+    <string name="pref_fixed_cost_summary">Base operativa (RD$)</string>
+    <string name="pref_fixed_cost_default">50</string>
+
+    <string name="pref_overlay_enabled_key">overlay_enabled</string>
+    <string name="pref_overlay_enabled_title">Activar overlay</string>
+    <string name="pref_overlay_enabled_summary">Muestra calculadora flotante sobre otras apps</string>
+    <string name="pref_overlay_enabled_default">true</string>
+
+    <string name="pref_show_over_didi_key">show_over_didi</string>
+    <string name="pref_show_over_didi_title">Mostrar sobre DiDi / inDrive</string>
+    <string name="pref_show_over_didi_summary">Overlay visible en apps de ridesharing</string>
+    <string name="pref_show_over_didi_default">true</string>
+</resources>

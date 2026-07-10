@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">RideCalc</string>
+    <string name="settings_title">Ajustes</string>
+    <string name="currency_dop">Peso Dominicano (DOP)</string>
+    <string name="currency_note">Todos los valores en RD$</string>
+    <string name="min_per_km_title">Precio mínimo por km</string>
+    <string name="min_per_km_summary">Rechaza viajes que paguen menos</string>
+    <string name="cost_per_km_title">Tu costo por km</string>
+    <string name="cost_per_km_summary">Gasolina + desgaste</string>
+    <string name="cost_per_min_title">Tu costo por min</string>
+    <string name="cost_per_min_summary">Tiempo = dinero</string>
+    <string name="fixed_cost_title">Costo fijo por viaje</string>
+    <string name="fixed_cost_summary">Base operativa</string>
+    <string name="overlay_title">Overlay flotante</string>
+    <string name="overlay_enabled">Activar overlay sobre apps</string>
+    <string name="overlay_over_didi">Mostrar sobre DiDi / inDrive</string>
+    <string name="save_config">Guardar configuración</string>
+    <string name="calculate">CALCULAR</string>
+    <string name="clear">LIMPIAR</string>
+    <string name="open_settings">Ajustes</string>
+    <string name="overlay_active">Overlay ACTIVO</string>
+    <string name="overlay_inactive">Overlay INACTIVO</string>
+    <string name="overlay_subtitle">Cuadro flotante visible sobre Uber / DiDi / inDrive</string>
+    <string name="how_to_use">¿Cómo usarlo?</string>
+    <string name="step_1">1️⃣ Activa el overlay</string>
+    <string name="step_2">2️⃣ Abre Uber, DiDi o inDrive</string>
+    <string name="step_3">3️⃣ Ve el viaje ofrecido</string>
+    <string name="step_4">4️⃣ Ingresa RD$, km y minutos</string>
+    <string name="step_5">5️⃣ RideCalc decide ✅ o ❌</string>
+    <string name="current_config">⚙️ Configuración actual</string>
+    <string name="trip_amount_hint">RD$ Monto del viaje</string>
+    <string name="km_hint">Km</string>
+    <string name="min_hint">Min</string>
+    <string name="result_take">✅ TÓMALO</string>
+    <string name="result_reject">❌ RECHÁZALO</string>
+    <string name="result_format">%s\nRD$%d netos\nRD$%d/hr · RD$%d/km</string>
+    <string name="config_saved">Configuración guardada</string>
+    <string name="fill_all_fields">Completa todos los campos</string>
+    <string name="overlay_permission_needed">Se necesita permiso de superposición</string>
+    <string name="grant_overlay_permission">Conceder permiso</string>
+    <string name="close">Cerrar</string>
+</resources>
